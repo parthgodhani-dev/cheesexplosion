@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/Campton-Book.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/Campton-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/Optima-Bold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <title>Domino's Singapore - 'Huat' A Cheesy New Year</title>
+</head>
+
+<body class="removePointer" id="my-pointer">
+    <div class="cursor cursor--small removeCursor"></div>
+    <!-- <div id="loader-wrapper">
+        <div class="pos-relative">
+            <div id="loader"></div>
+        </div>
+    </div> -->
+    <div class="main_game">
+        <header id="header">
+            <div class="head_bg" data-aos="fade-down" data-aos-duration="700">
+                <a href="./index.html"><img src="./images/btn_back.png" alt=""></a>
+            </div>
+        </header>
+
+        <div class="gamesplay">
+            <div class="waves_a right_animated"></div>
+            <div class="cardplay">
+                <div class="cont_box">
+                    <p>Select any of the red packets below to reveal your lucky prize!</p>
+                </div>
+                <div class="hideHand" id="hideHand">
+                    <div class="cards">
+                        <div class="wrap">
+                        <div class="rowbox">
+                                <div class="colbox" data-aos="zoom-in" data-aos-duration="700" data-img="./images/img_card_a.png">
+                                    <a class="ang-left" href="javascript:void(0)"><img src="./images/img_card_a.png" alt=""></a>
+                                </div>
+                                <div class="colbox" data-aos="zoom-in" data-aos-duration="900" data-img="./images/img_card_b.png">
+                                    <a class="ang-left" href="javascript:void(0)"><img src="./images/img_card_b.png" alt=""></a>
+                                </div>
+                                <div class="colbox" data-aos="zoom-in" data-aos-duration="1100" data-img="./images/img_card_c.png">
+                                    <a class="ang-left" href="javascript:void(0)"><img src="./images/img_card_c.png" alt=""></a>
+                                </div>
+                                <div class="colbox" data-aos="zoom-in" data-aos-duration="1300" data-img="./images/img_card_d.png">
+                                    <a class="ang-right" href="javascript:void(0)"><img src="./images/img_card_d.png" alt=""></a>
+                                </div>
+                                <div class="colbox" data-aos="zoom-in" data-aos-duration="1500" data-img="./images/img_card_e.png">
+                                    <a class="ang-right" href="javascript:void(0)"><img src="./images/img_card_e.png" alt=""></a>
+                                </div>
+                                <div class="colbox" data-aos="zoom-in" data-aos-duration="1700" data-img="./images/img_card_f.png">
+                                    <a class="ang-right" href="javascript:void(0)"><img src="./images/img_card_f.png" alt=""></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button 
+    type="button" 
+    class="js-confetti pop_button button" 
+    id="btn-open" 
+    data-toggle="modal" 
+    data-target="#goodiesModal" 
+    disabled
+>
+    <div class="btn-gamemain">
+        <img src="./images/btn_open.png" alt="">
+    </div>
+</button>
+
+
+                </div>
+            </div>
+            <div class="position">
+                <div class="waves_b right_animated"></div>
+                <div class="waves_c left_animated"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="foot_gamebox">
+            <div class="foot_left">
+                <div class="cloud_img game-move-left-bottom-1 cA">
+                    <img src="./images/object/foot_left/left-cloud-2.png" alt="">
+                </div>
+                <div class="cloud_img game-move-left-bottom-3 cC">
+                    <img src="./images/object/foot_left/left-middle-cloud.png" alt="">
+                </div>
+                <div class="cloud_img game-move-left-bottom-2 cD">
+                    <img src="./images/object/foot_left/left-cloud-1.png" alt="">
+                </div>
+            </div>
+            <div class="foot_right">
+                <div class="cloud_img game-move-right-bottom-1 cA">
+                    <img src="./images/object/foot_right/right-cloud-1.png" alt="">
+                </div>
+                <div class="cloud_img game-move-right-bottom-3 cB">
+                    <img src="./images/object/foot_right/right-cloud-2.png" alt="">
+                </div>
+                <div class="cloud_img game-move-right-bottom-2 cC">
+                    <img src="./images/object/foot_right/right-cloud-3.png" alt="">
+                </div>
+            </div>
+        </div>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/slim.js/4.0.7/Slim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.6.0/umd/popper.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.2.0/dist/confetti.browser.min.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="js/general.js"></script>
+        <div class="modal fade goodiesmodal" id="goodiesModal" tabindex="-1" aria-labelledby="goodiesModalLabel" aria-hidden="true" data-backdrop="static">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+
+                    <div class="modal-body">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12">
+
+                                    <div class="cont_box">
+
+                                        <!-- CARD ANIMATION IMAGE -->
+                                        <div class="card-anim">
+                                            <img id="simg" src="" alt="">
+                                        </div>
+
+                                        <!-- MAIN TEXT -->
+                                        <div class="top_cont">
+                                            <h2>Congratulations!</h2>
+                                            <p id="CongratulationsText">
+                                                The luck of the ‘Huat’ Tiger is with you! You’ve won yourself a XXX at a special price of XXX (UP:XXX). Redeem your prize now!
+                                            </p>
+                                        </div>
+
+                                        <!-- PRIZE IMAGE -->
+                                        <div class="prize_bg">
+                                            <img id="giftImg" src="" alt="">
+                                        </div>
+
+                                        <!-- BUTTONS -->
+                                        <div class="bot_cont">
+
+                                            <div class="d-flex justify-content-center flex-sm-row flex-column">
+
+                                                <!-- REDEEM BUTTON -->
+                                                <a data-dismiss="modal" aria-label="Close">
+                                                    <button type="button" class="button">
+                                                        <img src="./images/btn_redeem.png" alt="">
+                                                    </button>
+                                                </a>
+
+                                                <!-- SHARE BUTTON -->
+                                                <a href="https://www.facebook.com/sharer/sharer.php?u=http://66.42.53.70/anim_version"
+                                                target="_blank"
+                                                title="Share on Facebook"
+                                                onclick="window.open(this.href,'','menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600'); return false;">
+                                                    <button type="button" class="button">
+                                                        <img src="./images/btn_share_it.png" alt="">
+                                                    </button>
+                                                </a>
+                                            </div>
+
+                                            <!-- TIMER -->
+                                            <div class="w-100 text-center mt-3">
+                                                <p>You may draw another red packet again in seconds</p>
+                                                <p data-dismiss="modal" aria-label="Close">Skip</p>
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <!-- <script>
+        window.jQuery || document.write("<script src='js/jquery-1.10.2.min.js'>\x3C/script>")
+    </script> -->
+    <script>
+         $(document).ready(function() {
+            $(".ang-left").on("click", function(e) {
+                $('.card-anim').removeClass('right-move');
+                $('.card-anim').addClass('left-move');
+                e.preventDefault();
+            });
+            $(".ang-right").on("click", function(e) {
+                $('.card-anim').removeClass('left-move');
+                $('.card-anim').addClass('right-move');
+                e.preventDefault();
+            });
+        });
+        AOS.init();
+        $(function() {
+                $(window).mousemove(function(event) {
+                    $('#mouse-pointer').css({
+                        'top': event.pageY + 'px',
+                        'left': event.pageX + 'px'
+                    });
+                });
+
+            })
+            // $('html,body').css('cursor', 'url(/images/hand_small.png)');
+            // $('html,body').css('cursor', 'url(/images/cursorimg.png), auto');
+            // document.getElementsByTagName("body")[0].style.cursor = "url('https://d2gg9evh47fn9z.cloudfront.net/800px_COLOURBOX11312265.jpg'), auto";
+    </script>
+</body>
+
+</html>
